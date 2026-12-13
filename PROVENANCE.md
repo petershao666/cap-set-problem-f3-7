@@ -8,11 +8,11 @@ The v1.2.0 result is an exact-arithmetic, computer-assisted exclusion of every 2
 
 | Version | Result | Public record |
 |---|---|---|
-| v1.0.0 | Upper bound 279 | [Release](https://github.com/petershao666/cap7-upper279/releases/tag/v1.0.0), published 2026-09-05 at 07:45:53 UTC |
-| v1.1.0 | Upper bound 275 | [Release](https://github.com/petershao666/cap7-upper279/releases/tag/v1.1.0), published 2026-09-06 at 00:12:50 UTC |
-| v1.2.0 | Upper bound 274 | [Release](https://github.com/petershao666/cap7-upper279/releases/tag/v1.2.0); consult the release page for its publication timestamp and fixed commit |
-| v1.3.0-rc.1 | Upper bound 270, pre-release | [Manuscript and verification record](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.1) |
-| v1.3.0-rc.2 | Upper bound 268, pre-release | [Review archive](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.2) and [record of source hashes](review268/RECORD.json) |
+| v1.0.0 | Upper bound 279 | [Release](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.0.0), published 2026-09-05 at 07:45:53 UTC |
+| v1.1.0 | Upper bound 275 | [Release](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.1.0), published 2026-09-06 at 00:12:50 UTC |
+| v1.2.0 | Upper bound 274 | [Release](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.2.0); consult the release page for its publication timestamp and fixed commit |
+| v1.3.0-rc.1 | Upper bound 270, pre-release | [Manuscript and verification record](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.3.0-rc.1) |
+| v1.3.0-rc.2 | Upper bound 268, pre-release | [Review archive](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.3.0-rc.2) and [record of source hashes](review268/RECORD.json) |
 
 The December review exports the project record `AG7-GLOBAL-UPPER268`. See the [verification guide](review268/README.md) for the limits of the replay, shared inputs and path normalization. The stable citation and Zenodo archive remain tied to 274. The historical root manifest `AUDIT_SHA256SUMS.txt` belongs to v1.0.0.
 

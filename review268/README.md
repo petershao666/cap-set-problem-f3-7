@@ -1,6 +1,6 @@
 # Upper bound 268 for caps in AG(7,3)
 
-**12 December 2026 · [v1.3.0-rc.2](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.2) · Research pre-release**
+**12 December 2026 · [v1.3.0-rc.2](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.3.0-rc.2) · Research pre-release**
 
 A cap is a set of points containing no three distinct collinear points. Under the classification and completion assumptions in the [proof](PROOF.md) and [dependency audit](AUDIT.md), the project obtains **236 ≤ f(7,3) ≤ 268**. The [236 points](cap_n7_edel_236.json) give the lower bound. Existence at 237 and 268 remains open.
 
@@ -41,7 +41,7 @@ The grid counts measure the domains of the checks. A single cap could have many 
 
 ## Inspect the evidence archive
 
-Download [cap7-upper268-review.zip](https://github.com/petershao666/cap7-upper279/releases/download/v1.3.0-rc.2/cap7-upper268-review.zip) and [SHA256SUMS.txt](https://github.com/petershao666/cap7-upper279/releases/download/v1.3.0-rc.2/SHA256SUMS.txt) together. GitHub's automatic source archives contain only the repository checkout.
+Download [cap7-upper268-review.zip](https://github.com/petershao666/cap-set-problem-f3-7/releases/download/v1.3.0-rc.2/cap7-upper268-review.zip) and [SHA256SUMS.txt](https://github.com/petershao666/cap-set-problem-f3-7/releases/download/v1.3.0-rc.2/SHA256SUMS.txt) together. GitHub's automatic source archives contain only the repository checkout.
 
 ```sh
 shasum -a 256 -c SHA256SUMS.txt
@@ -62,4 +62,4 @@ The two final scans rely on earlier case exclusions, the five-dimensional cap cl
 
 For a hypothetical **268-point** cap, the maximum hyperplane population must be 103 or 104. At maximum 103, the number of directions with a layer of size at most 65 lies in 84–138 at a vacant centroid and 91–133 at an occupied centroid. The ZIP includes the corresponding reports in `next268/KERNEL105_REVIEW.md` and `next268/JOINT65_REVIEW.md` under the same campaign directory. These necessary conditions play no role in excluding 269.
 
-The [stable 274 release](https://github.com/petershao666/cap7-upper279/releases/tag/v1.2.0) and its [archived DOI](https://doi.org/10.5281/zenodo.22558919) retain their original scope.
+The [stable 274 release](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.2.0) and its [archived DOI](https://doi.org/10.5281/zenodo.22558919) retain their original scope.

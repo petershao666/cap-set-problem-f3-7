@@ -1,8 +1,10 @@
-# Cap set bounds in AG(7,3)
+# The cap set problem in AG(7,3)
+
+How many points can you choose in the seven-dimensional space $\mathbb{F}_3^7$ without putting three on a line? In additive combinatorics, these **cap sets** are exactly the subsets with no nontrivial three-term arithmetic progression. In finite geometry, the same problem asks for the largest cap in AG(7,3).
 
 **Research update (12 December 2026).** The project has internally verified **236 ≤ f(7,3) ≤ 268** under the stated low-dimensional classification and completion assumptions. The [proof](review268/PROOF.md) excludes a 269-point cap. The lower endpoint is the existing Calderbank–Fishburn construction. The exact maximum remains open, including whether a 237-point cap exists.
 
-**[Upper-268 review release (v1.3.0-rc.2)](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.2)** · [Verification guide](review268/README.md) · [Dependency audit](review268/AUDIT.md) · [Evidence ZIP](https://github.com/petershao666/cap7-upper279/releases/download/v1.3.0-rc.2/cap7-upper268-review.zip)
+**[Upper-268 review release (v1.3.0-rc.2)](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.3.0-rc.2)** · [Verification guide](review268/README.md) · [Dependency audit](review268/AUDIT.md) · [Evidence ZIP](https://github.com/petershao666/cap-set-problem-f3-7/releases/download/v1.3.0-rc.2/cap7-upper268-review.zip)
 
 In the last case, the same set would have at least 34 directions splitting its points as (61,104,104) and at most 29 such directions, or 11 if the centroid belongs to the set. The two final scans can be replayed from this checkout. Earlier case exclusions and the classification inputs are documented dependencies. This AI-assisted result awaits external review.
 
@@ -11,11 +13,11 @@ python3 review268/verify.py
 python3 review268/verify.py --replay-final
 ```
 
-The [previous 270 pre-release](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.1) preserves its manuscript, LaTeX source and five-branch verification record.
+The [previous 270 pre-release](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.3.0-rc.1) preserves its manuscript, LaTeX source and five-branch verification record.
 
 ## Archived upper bound of 274
 
-**Latest stable release: [v1.2.0](https://github.com/petershao666/cap7-upper279/releases/tag/v1.2.0), establishing 236 ≤ f(7,3) ≤ 274.**
+**Latest stable release: [v1.2.0](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.2.0), establishing 236 ≤ f(7,3) ≤ 274.**
 
 Archived release: [Zenodo, version 1.2.0-archive-r1](https://doi.org/10.5281/zenodo.22558919) (DOI: 10.5281/zenodo.22558919).
 
@@ -55,10 +57,10 @@ This release makes no publication-priority claim, no claim that a 274-point cap 
 
 | Release | Certified interval | Materials |
 |---|---|---|
-| [v1.2.0](https://github.com/petershao666/cap7-upper279/releases/tag/v1.2.0) | 236 ≤ f(7,3) ≤ 274 | `upper274/` |
-| [v1.1.0](https://github.com/petershao666/cap7-upper279/releases/tag/v1.1.0) | 236 ≤ f(7,3) ≤ 275 | `upper275/` |
-| [v1.0.0](https://github.com/petershao666/cap7-upper279/releases/tag/v1.0.0) | 236 ≤ f(7,3) ≤ 279 | `cap7_upper279/` and historical root audit files |
+| [v1.2.0](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.2.0) | 236 ≤ f(7,3) ≤ 274 | `upper274/` |
+| [v1.1.0](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.1.0) | 236 ≤ f(7,3) ≤ 275 | `upper275/` |
+| [v1.0.0](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.0.0) | 236 ≤ f(7,3) ≤ 279 | `cap7_upper279/` and historical root audit files |
 
-The repository retains its original name for continuity. The v1.0.0 and v1.1.0 releases and their assets are preserved.
+The repository was previously named `cap7-upper279`. Earlier releases and their assets are preserved.
 
-Heng Shao. *An exact-arithmetic certificate for f(7,3) ≤ 274*. Version 1.2.0 (2026-09-06). [GitHub release](https://github.com/petershao666/cap7-upper279/releases/tag/v1.2.0). Machine-readable metadata: [CITATION.cff](CITATION.cff).
+Heng Shao. *An exact-arithmetic certificate for f(7,3) ≤ 274*. Version 1.2.0 (2026-09-06). [GitHub release](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.2.0). Machine-readable metadata: [CITATION.cff](CITATION.cff).

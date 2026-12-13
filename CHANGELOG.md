@@ -6,7 +6,7 @@ The [upper-268 review](review268/README.md) excludes size 269 under the stated c
 
 ## v1.3.0-rc.1 — 2026-11-26
 
-The [upper-270 pre-release](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.1) includes a manuscript, its LaTeX source and a verification record for the five branches at size 271.
+The [upper-270 pre-release](https://github.com/petershao666/cap-set-problem-f3-7/releases/tag/v1.3.0-rc.1) includes a manuscript, its LaTeX source and a verification record for the five branches at size 271.
 
 ## v1.2.0 — 2026-09-06
 
