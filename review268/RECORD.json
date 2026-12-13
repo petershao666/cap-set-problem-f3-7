@@ -1,0 +1,33 @@
+{
+  "claim": "AG7-GLOBAL-UPPER268",
+  "date": "2026-12-12",
+  "evidence_manifest_sha256": "94e5fa05a514e58de2bd77abcf97a713295ca37588a1ddff1a9649d8470d59d1",
+  "exact_maximum": "unknown",
+  "files": {
+    "AUDIT.md": "5475a1588fa974eb411559c041d497f556c1e5bc72f68436d91c092afb8c6402",
+    "PROOF.md": "2901f91a67fbeb6de9da1c86b0b85d8bd202389c0adfeb582d4361600f083669",
+    "cap_n7_edel_236.json": "45c7f39f399ece4613a572fc2e80c7722ea251b6d9d926d101fe6e6d7c91b27e",
+    "final/consistent61_review.cpp": "d684f7a0f791e96ff9d36bc60e823e1d277ad8c65dba9caa76ec59ea097fad5e",
+    "final/consistent61_review.py": "6b0a57e4a9b0cac74d304bfa5eacf82cdaa0bbc107364825841729577efcc024",
+    "final/consistent61_review_run.log": "070b4eb7da615f37776119fda231c48af7afa7338a36783bd984de862ac48d22",
+    "final/floor61/agree/first_prices.json": "08f2c825898921d521c9ecc508e0cc22e3c5c818670a37455e299d950bc5e7fa",
+    "final/floor61/agree/second_prices.json": "db49d64f1f667e64197892274fd24233395a370d5ef60809f02c3fd208b46e26",
+    "final/high_anchor61_bal_pair.json": "762f58c0574c0d2bf71d04f70d4ee826d93f192a8a5f043b25f230a1a0de88d4",
+    "final/high_anchor61_pair.json": "74beb568b09fd1ceafc729fab42b483e62481f93845bed993ece83b9f8919d84",
+    "final/high_anchor61_review.cpp": "8fcd37cefde8b3bfca3a806d35c0ae1c362bf0cb27d9d6322c7ac1e8c9dbd9a9",
+    "final/high_anchor61_review.py": "ac02b522304e0906e23a890e014c01e9baee47d65055fa0abd2a5b8f3ad5e88f",
+    "final/high_anchor61_review_run.log": "d98e628e550fe9735b62cc7f4273c6795e0af70dd2c90d542a33cf174639da8b"
+  },
+  "interval": [
+    236,
+    268
+  ],
+  "registered_inputs": 1422,
+  "registry_sha256": "64dbfbe7d6cceb9428f62cf0e1dcca5b9dbb6aea5e7d0ae8adf42751cc349ea8",
+  "source_documents": {
+    "next269/UNION269.md": "51f93ca918b18e7716dd781cd5b988685feea70b839b9ac7a390e183fca6f6d6",
+    "next269/UNION269_REVIEW.md": "75a9ad8dad69a6b5f2eee49f8f9e6e1526b66bbf5463b31b67a627ac8e29de32"
+  },
+  "status": "internally verified under retained premises",
+  "version": "v1.3.0-rc.2"
+}

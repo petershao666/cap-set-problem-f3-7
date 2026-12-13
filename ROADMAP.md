@@ -1,5 +1,7 @@
 # Next steps after the certified upper bound 274
 
+> Historical plan for v1.2.0. See the [December 2026 review](review268/README.md) for the current interval and open cases.
+
 Planning date: 2026-09-06. The established interval in this release is 236 ≤ f(7,3) ≤ 274. The exact maximum and the existence of a 237-point cap remain unknown. This document proposes work; it does not certify further results.
 
 ## 1. Preserve the 274 proof and prepare a readable manuscript

@@ -1,8 +1,17 @@
 # Cap set bounds in AG(7,3)
 
-**Research update (26 November 2026).** The project has internally verified the computer-assisted bound **236 ≤ f(7,3) ≤ 270** under the stated low-dimensional classification and completion inputs. The argument excludes every 271-point cap by checking all five possible profiles of a minimum-score hyperplane direction. The lower endpoint is the existing Calderbank–Fishburn construction. Whether a 237-point cap exists remains open.
+**Research update (12 December 2026).** The project has internally verified **236 ≤ f(7,3) ≤ 268** under the stated low-dimensional classification and completion assumptions. The [proof](review268/PROOF.md) excludes a 269-point cap. The lower endpoint is the existing Calderbank–Fishburn construction. The exact maximum remains open, including whether a 237-point cap exists.
 
-**[270 manuscript and verification record (v1.3.0-rc.1)](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.1).** This pre-release includes the English manuscript, LaTeX source, and recorded five-branch verification. The full public replay package for 270 is in preparation.
+**[Upper-268 review release (v1.3.0-rc.2)](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.2)** · [Verification guide](review268/README.md) · [Dependency audit](review268/AUDIT.md) · [Evidence ZIP](https://github.com/petershao666/cap7-upper279/releases/download/v1.3.0-rc.2/cap7-upper268-review.zip)
+
+In the last case, the same set would have at least 34 directions splitting its points as (61,104,104) and at most 29 such directions, or 11 if the centroid belongs to the set. The two final scans can be replayed from this checkout. Earlier case exclusions and the classification inputs are documented dependencies. This AI-assisted result awaits external review.
+
+```sh
+python3 review268/verify.py
+python3 review268/verify.py --replay-final
+```
+
+The [previous 270 pre-release](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.1) preserves its manuscript, LaTeX source and five-branch verification record.
 
 ## Archived upper bound of 274
 
@@ -14,7 +23,7 @@ The proof excludes every 275-point cap in AG(7,3), using explicitly cited low-di
 
 Start with the [upper-274 package guide](upper274/README.md), [mathematical proof and dependency map](upper274/workspace/research_2026-09-05-upper274-continuation-r2/root_audit/global274/PROOF.md), [provenance record](PROVENANCE.md), and [next steps](ROADMAP.md). The new package preserves the proof's source dependencies and verification evidence under `upper274/workspace/`.
 
-## What has been verified
+### What was verified for 274
 
 - The complete direction-profile and completion-state cover reduces a hypothetical 275-cap to eight remaining minimum-direction branches. **All eight are now excluded.** Minimum-only exclusions remain distinct from ordinary forbidden profiles throughout the proof.
 - The final certificate's independent integer checks pass on **8,807,118 raw matrix rows** and **15,885 finite-support evaluations**. These cover three universal 40-point histogram inequalities, all 14 NC106 anchor cases, and the final seven-dimensional inequality.
@@ -23,7 +32,7 @@ Start with the [upper-274 package guide](upper274/README.md), [mathematical proo
 
 Row counts refer to evaluations within declared certificate covers, not distinct caps or affine-equivalence classes. The method verifies inequalities on necessary count configurations; it does not infer nonexistence from unsuccessful point searches or solver timeouts.
 
-## Reproduce the release
+### Reproduce the 274 release
 
 From the repository root:
 
@@ -34,7 +43,7 @@ python3 upper274/verify_release.py --mode final
 
 `quick` checks the packaged evidence and global integration. `final` additionally performs the final certificate's complete integer replay. **“Final” refers to the last certificate, not a new proof of every inherited theorem or a rerun of all historical classifications.** See the [package guide](upper274/README.md) for requirements, commands, and the precise boundary between fresh replay and inherited evidence. No discovery optimizer is needed for certificate verification.
 
-## Mathematical premises and provenance
+### Mathematical premises and provenance for 274
 
 The proof inherits the audited upper-275 baseline, including the specified Potechin and Thackeray bounds, classification and completion results. Additional finite inputs include complete 16- and 17-point histogram families and the complete five-dimensional 41-point family. The latter explicitly depends on Thackeray's Theorem 6.3 and the ancillary-list completeness assertion in Proposition 6.2(b). Reconstructing and checking published point lists does not independently reprove the completeness of those classification searches. The [proof's premise section](upper274/workspace/research_2026-09-05-upper274-continuation-r2/root_audit/global274/PROOF.md#premises-and-independence) records this boundary.
 
@@ -42,7 +51,7 @@ This is AI-assisted research. ChatGPT contributed earlier proof and certificate 
 
 This release makes no publication-priority claim, no claim that a 274-point cap exists, and no novelty claim for the included 236-point construction. No distribution license has been assigned. See the [provenance record](PROVENANCE.md) for release timestamps and certificate hashes.
 
-## Versions and citation
+## Stable versions and citation
 
 | Release | Certified interval | Materials |
 |---|---|---|

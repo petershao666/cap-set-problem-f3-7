@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.3.0-rc.2 — 2026-12-12
+
+The [upper-268 review](review268/README.md) excludes size 269 under the stated classification and completion assumptions. This pre-release includes the proof, dependency audit, 236-point witness, two final replay programs and a separate evidence archive. The new constraints on size 268 leave maximum hyperplane sizes 103 and 104 open.
+
+## v1.3.0-rc.1 — 2026-11-26
+
+The [upper-270 pre-release](https://github.com/petershao666/cap7-upper279/releases/tag/v1.3.0-rc.1) includes a manuscript, its LaTeX source and a verification record for the five branches at size 271.
+
 ## v1.2.0 — 2026-09-06
 
 The certified upper bound decreases from 275 to 274 by excluding every 275-point cap. All eight remaining minimum-direction branches are closed. The new `upper274/` package preserves the source dependency closure, proof and coverage records, integer certificates, and independent verification evidence.
